@@ -1,0 +1,45 @@
+# Ad4You Robots.txt
+# https://ad4you.com
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://ad4you.com/sitemap.xml
+
+# Disallow admin and dashboard pages from indexing
+Disallow: /dashboard/
+Disallow: /dashboard/*
+
+# Allow specific pages
+Allow: /
+Allow: /login
+Allow: /signup
+Allow: /privacy-policy
+Allow: /terms
+Allow: /contact
+
+# Crawl-delay for politeness
+Crawl-delay: 1
+
+# Block aggressive bots
+User-agent: AhrefsBot
+Crawl-delay: 10
+
+User-agent: MJ12bot
+Crawl-delay: 10
+
+User-agent: SemrushBot
+Crawl-delay: 10
